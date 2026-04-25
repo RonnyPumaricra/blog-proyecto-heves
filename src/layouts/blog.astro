@@ -14,6 +14,10 @@ const asideNav = [
         name: "Factores ambientales",
         path: "/factores-ambientales",
     },
+    {
+        name: "Activos del proyecto",
+        path: "/activos-del-proyecto",
+    },
 ]
 
 import CrossIcon from "../icons/cross.astro"
@@ -53,11 +57,10 @@ import CrossIcon from "../icons/cross.astro"
                     <slot></slot>
                 </Content>
             </main>
-            
-            <Footer></Footer>
         </div>
 
 
+        <Footer></Footer>
 
 	</body>
 </html>
@@ -66,11 +69,20 @@ import CrossIcon from "../icons/cross.astro"
 
 <style>
 
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
 body.show-aside {
 }
 
-body > :global(header) {
-    grid-column: span 2;
+body > :global(footer) {
+    margin-top: auto;
 }
 
 aside {
