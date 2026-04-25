@@ -1,0 +1,144 @@
+---
+import "../css/index.css"
+import Header from "../pagecomponents/bloglayout/header.astro"
+import Content from "../pagecomponents/bloglayout/content.astro"
+import Footer from "../pagecomponents/bloglayout/footer.astro"
+
+
+const asideNav = [
+    {
+        name: "Análisis de interesados",
+        path: "/analisis-de-interesados",
+    },
+    {
+        name: "Factores ambientales",
+        path: "/factores-ambientales",
+    },
+]
+
+import CrossIcon from "../icons/cross.astro"
+
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+	</head>
+	<body>
+
+        <Header></Header>
+
+        <aside>
+            <button>
+                <CrossIcon></CrossIcon>
+            </button>
+            <nav>
+                {asideNav.map(it => <a href={it.path}>{it.name}</a>)}
+                
+            </nav>
+        </aside>
+
+        <div>
+            
+            <main class="max-width">
+                <section class="hero">
+                    <img src="/assets/img/analisis-de-interesados.jpg" alt="">
+                </section>
+                <Content>
+                    <slot></slot>
+                </Content>
+            </main>
+            
+            <Footer></Footer>
+        </div>
+
+
+
+	</body>
+</html>
+
+
+
+<style>
+
+body.show-aside {
+}
+
+body > :global(header) {
+    grid-column: span 2;
+}
+
+aside {
+    display: grid;
+
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+
+    width: 240px;
+    border-right: 2px solid #01224f;
+    background: white;
+
+    
+    grid-template-rows: 3.5rem auto;
+
+    translate: -250px 0;
+
+    transition: translate 150ms;
+}
+
+aside button {
+    align-self: center;
+    justify-self: start;
+    width: 3rem;
+    padding: .5rem;
+    background: transparent;
+    border: none;
+}
+
+.show-aside aside {
+    translate: 0;
+}
+
+.show-aside aside nav {
+
+    display: flex;
+    flex-direction: column;
+    padding: 0 16px;
+}
+
+.show-aside aside nav a {
+    margin-block: 12px;
+}
+
+main {
+    padding-block-end: 128px;
+}
+
+.hero {
+    margin-bottom: 32px;
+}
+.hero img {
+    width: 100%;
+    aspect-ratio: 8 / 3;
+    object-fit: cover;
+    border-radius: 16px;
+}
+</style>
+
+<script>
+
+
+const Button = document.querySelector("aside button");
+
+Button?.addEventListener("click", () => {
+    document.body.classList.toggle("show-aside");
+});
+
+</script>

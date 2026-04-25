@@ -1,0 +1,46 @@
+/* Definición de las fuentes Poppins usando @font-face */
+
+/* Regular */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/assets/fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400; /* O el peso que corresponda a Regular */
+  font-style: normal;
+  font-display: swap; /* Recomendado para mejorar la legibilidad */
+}
+
+/* Medium */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/assets/fonts/Poppins/Poppins-Medium.ttf') format('truetype');
+  font-weight: 500; /* Ejemplo: Corresponde a Medium */
+  font-style: normal;
+  font-display: swap;
+}
+
+/* SemiBold */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/assets/fonts/Poppins/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600; /* Ejemplo: Corresponde a SemiBold */
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/assets/fonts/Poppins/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700; /* Ejemplo: Corresponde a Bold */
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Light */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/assets/fonts/Poppins/Poppins-Light.ttf') format('truetype');
+  font-weight: 300; /* Ejemplo: Corresponde a Light */
+  font-style: normal;
+  font-display: swap;
+}

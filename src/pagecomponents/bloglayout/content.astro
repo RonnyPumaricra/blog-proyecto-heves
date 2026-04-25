@@ -1,0 +1,47 @@
+<div>
+    <slot></slot>
+</div>
+
+<style>
+    div {
+        --margin-space: calc((100% - 800px) / 2);
+    }
+
+    div > :global(:not(.wider)) {
+        margin-inline: var(--margin-space);
+    }
+
+
+    div :global(:is(h1, h2, h3)) {
+        margin-top: 1.5em;
+    }
+
+    div :global(:is(h1, h2, h3, h4, h5, h6, p, blockquote)) {
+        margin-bottom: 0.75em;
+    }
+
+    div :global(.may-overflow) {
+        overflow-x: auto;
+    }
+
+    div :global(table) {
+        width: 100%;
+        border-collapse: collapse;
+        border-bottom: 4px solid #00529a;
+    }
+
+    div :global(table th) {
+        background: #00529a;
+        color: white;
+        padding: .5rem 1rem;
+    }
+
+    div :global(table td) {
+        color: black;
+        padding: .5rem 1rem;
+    }
+    div :global(table tbody tr:nth-child(even) td) {
+        background: #f0f5f7;
+        padding: .5rem 1rem;
+    }
+</style>

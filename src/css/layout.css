@@ -1,0 +1,7 @@
+:root {
+    --header-height: 3.5rem;
+}
+
+.max-width {
+    padding-inline: calc((100% - 1200px) / 2);
+}

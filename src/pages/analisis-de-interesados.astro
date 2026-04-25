@@ -1,0 +1,381 @@
+---
+import BlogLayout from "../layouts/blog.astro";
+---
+
+<BlogLayout>
+	<h1>Análisis de Stakeholders</h1>
+
+    <p>El análisis de interesados del proyecto incluye los procesos para identificar a las personas, grupos u organizaciones que pueden afectar o ser afectados por el proyecto, para analizar sus expectativas e impacto, y para desarrollar estrategias de gestión adecuadas que logren una participación eficaz en las decisiones y en la ejecución del proyecto (PMBOK, 6.ª edición).
+    </p>
+    <p>El presente documento aplica dicho análisis al proyecto: Uso de PMBOK para la planificación e ITIL para el diseño de procesos de gestión de incidentes y cambios, desarrollado en el Hospital de Emergencias Villa El Salvador (HEVES), Lima.</p>
+    
+
+    <h2>Identificación de Stakeholders</h2>
+
+    <h3>Interesados internos individuales</h3>
+
+    <div class="wider may-overflow">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cargo / Rol</th>
+                    <th>Área / Unidad</th>
+                    <th>Interés</th>
+                    <th>Poder</th>
+                    <th>Actitud</th>
+                    <th>Estrategia</th>
+                    <th>Correo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Hugo Efrend Rojas Olivera</td>
+                    <td>Director Ejecutivo</td>
+                    <td>Dirección Ejecutiva</td>
+                    <td>Muy alto</td>
+                    <td>Muy alto</td>
+                    <td>Favorable</td>
+                    <td>Gestionar de cerca</td>
+                    <td>hugo.rojas@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Luis Carlos Almanza Cáceres</td>
+                    <td>Asesor de Dirección Ejecutiva</td>
+                    <td>Dirección Ejecutiva</td>
+                    <td>Alto</td>
+                    <td>Alto</td>
+                    <td>Favorable</td>
+                    <td>Gestionar de cerca</td>
+                    <td>luis.almanza@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Paola Jesus Llave Escobedo</td>
+                    <td>Jefa de la Unidad de Tecnologías de la Información</td>
+                    <td>Unidad TI</td>
+                    <td>Muy alto</td>
+                    <td>Alto</td>
+                    <td>Favorable</td>
+                    <td>Gestionar de cerca</td>
+                    <td>paola.llave@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Eduardo Martín Rojas Lecca</td>
+                    <td>Jefe de la Oficina de Administración</td>
+                    <td>Administración</td>
+                    <td>Medio</td>
+                    <td>Alto</td>
+                    <td>Neutro</td>
+                    <td>Mantener satisfecho</td>
+                    <td>eduardo.rojas@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Marco Antonio Cumpa Cortez</td>
+                    <td>Jefe de la Oficina de Planeamiento y Presupuesto</td>
+                    <td>Planeamiento y Presupuesto</td>
+                    <td>Medio</td>
+                    <td>Alto</td>
+                    <td>Favorable</td>
+                    <td>Mantener satisfecho</td>
+                    <td>marco.cumpa@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Jonathan Aaron Paredes Flores</td>
+                    <td>Jefe de la Unidad de Gestión de la Calidad</td>
+                    <td>Gestión de la Calidad</td>
+                    <td>Alto</td>
+                    <td>Medio</td>
+                    <td>Favorable</td>
+                    <td>Mantener informado</td>
+                    <td>jonathan.paredes@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Liana Valeria Díaz Chaña</td>
+                    <td>Jefa del Órgano de Control Institucional</td>
+                    <td>OCI</td>
+                    <td>Medio</td>
+                    <td>Alto</td>
+                    <td>Neutro</td>
+                    <td>Mantener satisfecho</td>
+                    <td>No disponible</td>
+                </tr>
+                <tr>
+                    <td>Marcos Hugo Vivas Vivas</td>
+                    <td>Jefe de la Unidad de Asesoría Jurídica</td>
+                    <td>Asesoría Jurídica</td>
+                    <td>Bajo</td>
+                    <td>Medio</td>
+                    <td>Neutro</td>
+                    <td>Monitorear</td>
+                    <td>marcos.vivas@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Shirley Indira Ortiz Garcia</td>
+                    <td>Jefa de la Unidad de Logística</td>
+                    <td>Logística</td>
+                    <td>Bajo</td>
+                    <td>Medio</td>
+                    <td>Neutro</td>
+                    <td>Monitorear</td>
+                    <td>shirley.ortiz@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>René Camilla Teniente</td>
+                    <td>Jefe de la Oficina de Gestión de Recursos Humanos / Oficial de Integridad</td>
+                    <td>Recursos Humanos</td>
+                    <td>Medio</td>
+                    <td>Medio</td>
+                    <td>Neutro</td>
+                    <td>Mantener informado</td>
+                    <td>rene.camilla@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Giancarlo Jamanca Paredes</td>
+                    <td>Jefe de la Unidad de Ingeniería Clínica, Hospitalaria y de Servicios</td>
+                    <td>Ingeniería Clínica</td>
+                    <td>Alto</td>
+                    <td>Medio</td>
+                    <td>Favorable</td>
+                    <td>Mantener informado</td>
+                    <td>giancarlo.jamanca@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Mónica Carolina Ávila Cruz</td>
+                    <td>Jefa del Departamento de Articulación Prestacional / Servicio de Atención al Usuario</td>
+                    <td>Articulación Prestacional</td>
+                    <td>Alto</td>
+                    <td>Medio</td>
+                    <td>Favorable</td>
+                    <td>Mantener informado</td>
+                    <td>monica.avila@heves.gob.pe</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+    <h3>Interesados internos operativos</h3>
+
+    <div class="wider may-overflow">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre del Grupo</th>
+                    <th>Áreas que Representa</th>
+                    <th>Puntos de Contacto</th>
+                    <th>Interés</th>
+                    <th>Poder</th>
+                    <th>Actitud</th>
+                    <th>Estrategia</th>
+                    <th>Correo referencia</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Personal Asistencial de Emergencia y UCI</td>
+                    <td>Emergencia, Cuidados Críticos, Servicio de Emergencia</td>
+                    <td>Juan Pablo Rivero Vallenas / Fernando Rojas Villacorta / Pablo Lister Blondet</td>
+                    <td>Muy alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Mantener informado</td>
+                    <td>juan.rivero@heves.gob.pe / fernando.rojas@heves.gob.pe / pablo.lister@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Personal de Enfermería (HEVES)</td>
+                    <td>Servicio de Enfermería</td>
+                    <td>Lizbeth Mariela Escobedo Salazar (Punto de contacto)</td>
+                    <td>Alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Mantener informado</td>
+                    <td>lisbeth.escobedo@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Personal de Apoyo al Diagnóstico y Farmacia</td>
+                    <td>Apoyo al Diagnóstico, Banco de Sangre, Farmacia</td>
+                    <td>José Casas Roca / Brayan Galvez Marticorena / Jaquelin Castro Espejo (Puntos de contacto)</td>
+                    <td>Alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Mantener informado</td>
+                    <td>jose.casas@heves.gob.pe / brayan.galvez@heves.gob.pe / jaquelin.castro@heves.gob.pe</td>
+                </tr>
+                <tr>
+                    <td>Personal Médico y Asistencial de Hospitalización</td>
+                    <td>Hospitalización Clínico Quirúrgico (Pediatría, Medicina, Cirugía, Gineco.), Atención Ambulatoria, Referencia y Contrarreferencia</td>
+                    <td>Carlos Urbano Durand / Kelly Bernales Zavala / Ricardo Paredes Pascual (Puntos de contacto)</td>
+                    <td>Alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Mantener informado</td>
+                    <td>carlos.urbano@heves.gob.pe / kelly.bernales@heves.gob.pe / ricardo.paredes@heves.gob.pe</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+    <h3>Interesados internos (Equipo UNTELS)</h3>
+
+    <div class="wider may-overflow">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cargo</th>
+                    <th>Rol</th>
+                    <th>Interés</th>
+                    <th>Poder</th>
+                    <th>Actitud</th>
+                    <th>Estrategia</th>
+                    <th>Correo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Junior Joel Perez Damian</td>
+                    <td>Organizador Estudiante</td>
+                    <td>Organizador-Estudiante</td>
+                    <td>Alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Gestionar de cerca</td>
+                    <td>2223010198@untels.edu.pe</td>
+                </tr>
+                <tr>
+                    <td>Jorge Rafael Roncal Saravia</td>
+                    <td>Organizador Estudiante</td>
+                    <td>Organizador-Estudiante</td>
+                    <td>Alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Gestionar de cerca</td>
+                    <td>2223010033@untels.edu.pe</td>
+                </tr>
+                <tr>
+                    <td>Marcelo Samuel Molina Vera</td>
+                    <td>Organizador Estudiante</td>
+                    <td>Organizador-Estudiante</td>
+                    <td>Alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Gestionar de cerca</td>
+                    <td>2223010103@untels.edu.pe</td>
+                </tr>
+                <tr>
+                    <td>Ronny Luis Pumaricra Meneses</td>
+                    <td>Colaborador Estudiante</td>
+                    <td>Colaborador-Estudiante</td>
+                    <td>Alto</td>
+                    <td>Bajo</td>
+                    <td>Favorable</td>
+                    <td>Gestionar de cerca</td>
+                    <td>2223010014@untels.edu.pe</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3>Interesados externos</h3>
+
+    <div class="wider may-overflow">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cargo</th>
+                    <th>Rol</th>
+                    <th>Interés</th>
+                    <th>Poder</th>
+                    <th>Actitud</th>
+                    <th>Estrategia</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>MINSA</td>
+                    <td>Ministerio de Salud del Perú</td>
+                    <td>Externo</td>
+                    <td>Bajo</td>
+                    <td>Muy alto</td>
+                    <td>Neutro</td>
+                    <td>Mantener satisfecho</td>
+                </tr>
+                <tr>
+                    <td>Pacientes del HEVES</td>
+                    <td>Beneficiarios indirectos</td>
+                    <td>Externo</td>
+                    <td>Muy alto</td>
+                    <td>Muy bajo</td>
+                    <td>Favorable</td>
+                    <td>Monitorear</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <h2>Matriz de poder</h2>
+
+    <div class="wider may-overflow">
+    
+        <table>
+        <tr>
+            <th rowspan="2">PODER</th>
+            <th colspan="2">INTERÉS</th>
+        </tr>
+        <tr>
+            <th>BAJO</th>
+            <th>ALTO</th>
+        </tr>
+    
+        <tr>
+            <th>ALTO</th>
+            <td>
+            <strong>MANTENER SATISFECHOS</strong><br>
+            Alto poder, bajo interés<br><br>
+            MINSA<br>
+            Liana Díaz Chaña (OCI)<br>
+            Eduardo Rojas Lecca (Administración)<br>
+            Marco Cumpa Cortez (OPP)
+            </td>
+            <td>
+            <strong>GESTIONAR DE CERCA</strong><br>
+            Alto poder, alto interés - CLAVE<br><br>
+            Hugo Rojas Olivera (Director Ejecutivo)<br>
+            Luis Almanza Cáceres (Asesor Dirección)<br>
+            Paola Llave Escobedo (Jefa UTI)<br>
+            Equipo Docente y Estudiantil UNTELS
+            </td>
+        </tr>
+    
+        <tr>
+            <th>BAJO</th>
+            <td>
+            <strong>MONITOREAR</strong><br>
+            Bajo poder, bajo interés<br><br>
+            Marcos Vivas (Asesoría Jurídica)<br>
+            Shirley Ortiz (Logística)
+            </td>
+            <td>
+            <strong>MANTENER INFORMADOS</strong><br>
+            Bajo poder, alto interés<br><br>
+            Personal Asistencial de Emergencia y UCI<br>
+            Personal de Enfermería<br>
+            Personal Apoyo al Diagnóstico y Farmacia<br>
+            Personal Médico de Hospitalización<br>
+            Jonathan Paredes (Gestión de Calidad)<br>
+            René Camilla (Recursos Humanos)<br>
+            Giancarlo Jamanca (Ingeniería Clínica)<br>
+            Mónica Ávila (Articulación Prestacional)<br>
+            Pacientes del HEVES
+            </td>
+        </tr>
+        </table>
+
+    </div>
+
+
+
+</BlogLayout>
